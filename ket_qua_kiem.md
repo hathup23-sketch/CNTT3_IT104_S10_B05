@@ -1,7 +1,7 @@
 # Phiếu kết quả kiểm
 
 Họ tên: Phạm Thị Thu Hà
-Lớp: 
+Lớp: CNTT3
 Trình duyệt và phiên bản (chrome://version hoặc edge://version): Chromium 
 
 | Việc kiểm | Kết quả bạn thấy |
